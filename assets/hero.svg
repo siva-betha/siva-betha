@@ -1,28 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 320" width="100%" height="100%">
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071713"/><stop offset=".55" stop-color="#0b1f1a"/><stop offset="1" stop-color="#10152a"/></linearGradient>
- <linearGradient id="line" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#34d399"/><stop offset=".55" stop-color="#22d3ee"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
- <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#9ca3af" stroke-opacity=".08"/></pattern>
- <radialGradient id="glow"><stop stop-color="#10b981" stop-opacity=".18"/><stop offset="1" stop-color="#10b981" stop-opacity="0"/></radialGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b0c14"/><stop offset=".55" stop-color="#151629"/><stop offset="1" stop-color="#090b12"/></linearGradient>
+ <linearGradient id="aurora" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#22d3ee"/><stop offset=".52" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+ <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22d3ee"><animate attributeName="stop-color" values="#22d3ee;#a78bfa;#f472b6;#22d3ee" dur="7s" repeatCount="indefinite"/></stop><stop offset=".55" stop-color="#a78bfa"><animate attributeName="stop-color" values="#a78bfa;#f472b6;#22d3ee;#a78bfa" dur="7s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#f472b6"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#22d3ee" stop-opacity=".24"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+ <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#fff" opacity=".08"/></pattern>
+ <filter id="blur"><feGaussianBlur stdDeviation="22"/></filter>
 </defs>
-<rect width="1000" height="330" rx="22" fill="url(#bg)"/><rect width="1000" height="330" rx="22" fill="url(#grid)"/>
-<circle cx="820" cy="80" r="260" fill="url(#glow)"/>
-<rect x="1" y="1" width="998" height="328" rx="21" fill="none" stroke="url(#line)" stroke-opacity=".65"/>
-<g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
- <rect x="48" y="38" width="160" height="28" rx="14" fill="#102c24" stroke="#34d399" stroke-opacity=".55"/>
- <circle cx="64" cy="52" r="4" fill="#34d399"/><text x="78" y="56" fill="#a7f3d0" font-size="11" letter-spacing="1.4">ENGINEERING PROFILE</text>
- <text x="48" y="125" fill="#e5e7eb" font-size="46" font-weight="800" letter-spacing="-1.5">SIVA BETHA</text>
- <text x="50" y="164" fill="#6ee7b7" font-size="18" font-weight="600">Full-Stack Software Engineer</text>
- <text x="50" y="202" fill="#a7b8b0" font-size="14">Backend systems · Data pipelines · Real-time applications</text>
- <text x="50" y="260" fill="#64748b" font-size="12">$ whoami</text>
- <text x="50" y="282" fill="#d1fae5" font-size="13">Building reliable software from APIs to production workflows.</text>
+<rect width="920" height="320" rx="18" fill="url(#bg)"/><rect width="920" height="320" rx="18" fill="url(#dots)"/>
+<ellipse cx="760" cy="110" rx="240" ry="180" fill="url(#glow)" filter="url(#blur)"/>
+<rect x="1" y="1" width="918" height="318" rx="17" fill="none" stroke="url(#aurora)" stroke-opacity=".8"/>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,monospace">
+ <rect x="42" y="34" width="188" height="27" rx="13" fill="#17192b" stroke="#22d3ee" stroke-opacity=".5"/>
+ <circle cx="58" cy="47.5" r="4" fill="#34d399"/><text x="70" y="52" fill="#c4f1f9" font-size="10" letter-spacing="1.4">SOFTWARE ENGINEERING</text>
+ <text x="42" y="128" fill="#f4f4f8" font-size="48" font-weight="800" letter-spacing="-2">SIVA BETHA</text>
+ <text x="45" y="166" fill="url(#txt)" font-size="19" font-weight="700">Full-Stack Software Engineer</text>
+ <text x="45" y="199" fill="#b7bacb" font-size="13">Backend engineering  /  Data systems  /  Product development</text>
+ <path d="M45 224H560" stroke="#3d4059" stroke-width="1"/>
+ <text x="45" y="250" fill="#7c829c" font-size="11">$ focus --build --ship</text>
+ <text x="45" y="274" fill="#e3e7f3" font-size="13">Reliable software. Practical products. Connected systems.</text>
 </g>
-<g transform="translate(700 70)" fill="none" stroke="url(#line)" stroke-width="1.5">
- <rect x="0" y="0" width="240" height="185" rx="18" fill="#071713" fill-opacity=".55" stroke-opacity=".5"/>
- <path d="M22 40H218M22 72H218M22 104H218M22 136H218" stroke="#94a3b8" stroke-opacity=".14" stroke-dasharray="3 6"/>
- <rect x="30" y="54" width="42" height="42" rx="9" fill="#0e3026"/><rect x="98" y="54" width="42" height="42" rx="9" fill="#0e2630"/><rect x="166" y="54" width="42" height="42" rx="9" fill="#171d37"/>
- <path d="M72 75H98M140 75H166M51 96V125H187V96" stroke-width="1.4"/>
- <circle cx="51" cy="145" r="15" fill="#102c24"/><circle cx="119" cy="145" r="15" fill="#102c24"/><circle cx="187" cy="145" r="15" fill="#102c24"/>
- <path d="M45 145h12m-6-6v12M113 145h12m-6-6v12M181 145h12m-6-6v12" stroke="#6ee7b7"/>
+<g transform="translate(650 52)">
+ <rect width="220" height="216" rx="15" fill="#101322" stroke="url(#aurora)" stroke-opacity=".75"/>
+ <text x="18" y="27" fill="#8991aa" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.5">SYSTEM MAP / 01</text>
+ <g stroke="#65708c" stroke-opacity=".8" fill="none" stroke-width="1.4">
+  <path d="M48 84H110M110 84H172M110 84V142M48 84V142M172 84V142"/>
+  <path d="M48 142H110H172"/>
+ </g>
+ <g>
+  <rect x="23" y="56" width="50" height="52" rx="9" fill="#12303a" stroke="#22d3ee"/>
+  <rect x="85" y="56" width="50" height="52" rx="9" fill="#24203b" stroke="#a78bfa"/>
+  <rect x="147" y="56" width="50" height="52" rx="9" fill="#351e36" stroke="#f472b6"/>
+  <rect x="23" y="126" width="50" height="52" rx="9" fill="#172b2b" stroke="#34d399"/>
+  <rect x="85" y="126" width="50" height="52" rx="9" fill="#20263b" stroke="#818cf8"/>
+  <rect x="147" y="126" width="50" height="52" rx="9" fill="#2b2438" stroke="#c084fc"/>
+ </g>
+ <g fill="#eef2ff" font-family="ui-monospace,monospace" font-size="8" text-anchor="middle">
+  <text x="48" y="86">API</text><text x="110" y="86">EVENTS</text><text x="172" y="86">DATA</text>
+  <text x="48" y="156">UI</text><text x="110" y="156">CLOUD</text><text x="172" y="156">EDGE</text>
+ </g>
+ <circle cx="110" cy="202" r="3" fill="#34d399"/><text x="121" y="205" fill="#aab2c8" font-family="ui-monospace,monospace" font-size="9">SYSTEMS IN MOTION</text>
 </g>
 </svg>

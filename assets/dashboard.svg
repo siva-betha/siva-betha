@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 390" width="100%" height="100%">
+<defs>
+ <linearGradient id="dbg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d0e16"/><stop offset=".55" stop-color="#151629"/><stop offset="1" stop-color="#0a0b12"/></linearGradient>
+ <linearGradient id="dedge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+</defs>
+<rect width="920" height="390" rx="16" fill="url(#dbg)"/><rect x="1" y="1" width="918" height="388" rx="15" fill="none" stroke="url(#dedge)" stroke-opacity=".75"/>
+<text x="28" y="35" fill="#22d3ee" font-family="ui-monospace,monospace" font-size="11" letter-spacing="2">04 / ENGINEERING SNAPSHOT</text>
+<g transform="translate(25 58)">
+ <rect width="275" height="300" rx="13" fill="#111321" stroke="#22d3ee" stroke-opacity=".65"/>
+ <rect x="16" y="16" width="66" height="66" rx="10" fill="#20243a" stroke="#a78bfa"/>
+ <text x="49" y="57" text-anchor="middle" fill="#e9eaf5" font-family="ui-monospace,monospace" font-size="22" font-weight="700">SB</text>
+ <text x="99" y="37" fill="#f3f4fa" font-family="ui-monospace,monospace" font-size="18" font-weight="700">Siva Betha</text>
+ <text x="99" y="59" fill="#aab2c8" font-family="ui-monospace,monospace" font-size="10">FULL-STACK ENGINEER</text>
+ <text x="16" y="112" fill="#22d3ee" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.5">CORE STRENGTHS</text>
+ <g font-family="ui-monospace,monospace" font-size="11" fill="#e5e7eb">
+  <text x="18" y="141">01  Backend &amp; API engineering</text><text x="18" y="170">02  Data &amp; event-driven systems</text><text x="18" y="199">03  Full-stack product delivery</text><text x="18" y="228">04  Industrial IoT &amp; analytics</text>
+ </g>
+ <path d="M16 248H259" stroke="#3a3e55"/>
+ <text x="16" y="271" fill="#aab2c8" font-family="ui-monospace,monospace" font-size="10">HYDERABAD, INDIA</text>
+ <text x="16" y="287" fill="#34d399" font-family="ui-monospace,monospace" font-size="10">AVAILABLE FOR ENGINEERING</text>
+</g>
+<g transform="translate(320 58)">
+ <rect width="575" height="300" rx="13" fill="#111321" stroke="#a78bfa" stroke-opacity=".6"/>
+ <text x="22" y="31" fill="#c4b5fd" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.5">INDUSTRIAL DATA FLOW / CONCEPTUAL VIEW</text>
+ <g transform="translate(22 57)" font-family="ui-monospace,monospace">
+  <rect width="112" height="67" rx="8" fill="#142a33" stroke="#22d3ee"/><text x="56" y="27" text-anchor="middle" fill="#e5e7eb" font-size="12">PLC / EDGE</text><text x="56" y="47" text-anchor="middle" fill="#93a4b8" font-size="9">signal source</text>
+  <path d="M112 33H137" stroke="#7c829c" stroke-width="1.5"/><path d="M132 28L138 33L132 38" fill="none" stroke="#7c829c"/>
+  <rect x="138" width="112" height="67" rx="8" fill="#211e37" stroke="#a78bfa"/><text x="194" y="27" text-anchor="middle" fill="#e5e7eb" font-size="12">STREAM</text><text x="194" y="47" text-anchor="middle" fill="#93a4b8" font-size="9">Kafka / NATS</text>
+  <path d="M250 33H275" stroke="#7c829c" stroke-width="1.5"/><path d="M270 28L276 33L270 38" fill="none" stroke="#7c829c"/>
+  <rect x="276" width="112" height="67" rx="8" fill="#2b1e32" stroke="#f472b6"/><text x="332" y="27" text-anchor="middle" fill="#e5e7eb" font-size="12">TIME SERIES</text><text x="332" y="47" text-anchor="middle" fill="#93a4b8" font-size="9">InfluxDB</text>
+  <path d="M388 33H413" stroke="#7c829c" stroke-width="1.5"/><path d="M408 28L414 33L408 38" fill="none" stroke="#7c829c"/>
+  <rect x="414" width="112" height="67" rx="8" fill="#172c2b" stroke="#34d399"/><text x="470" y="27" text-anchor="middle" fill="#e5e7eb" font-size="12">PRODUCT UI</text><text x="470" y="47" text-anchor="middle" fill="#93a4b8" font-size="9">APIs / charts</text>
+ </g>
+ <text x="22" y="166" fill="#22d3ee" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.4">ENGINEERING DOMAINS</text>
+ <g font-family="ui-monospace,monospace" font-size="11">
+  <rect x="22" y="181" width="166" height="37" rx="7" fill="#192031" stroke="#22d3ee" stroke-opacity=".5"/><text x="34" y="204" fill="#e5e7eb">API &amp; integrations</text>
+  <rect x="200" y="181" width="166" height="37" rx="7" fill="#211e37" stroke="#a78bfa" stroke-opacity=".5"/><text x="212" y="204" fill="#e5e7eb">Event processing</text>
+  <rect x="378" y="181" width="174" height="37" rx="7" fill="#2b1e32" stroke="#f472b6" stroke-opacity=".5"/><text x="390" y="204" fill="#e5e7eb">Analytics dashboards</text>
+  <rect x="22" y="231" width="166" height="37" rx="7" fill="#192b29" stroke="#34d399" stroke-opacity=".5"/><text x="34" y="254" fill="#e5e7eb">Cloud &amp; containers</text>
+  <rect x="200" y="231" width="166" height="37" rx="7" fill="#192031" stroke="#818cf8" stroke-opacity=".5"/><text x="212" y="254" fill="#e5e7eb">Document workflows</text>
+  <rect x="378" y="231" width="174" height="37" rx="7" fill="#242031" stroke="#c084fc" stroke-opacity=".5"/><text x="390" y="254" fill="#e5e7eb">Production support</text>
+ </g>
+ <text x="22" y="285" fill="#7c829c" font-family="ui-monospace,monospace" font-size="9">ILLUSTRATIVE ARCHITECTURE — NOT A LIVE SYSTEM MONITOR</text>
+</g></svg>

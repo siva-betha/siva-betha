@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#07110D"/><stop offset=".55" stop-color="#0B1712"/><stop offset="1" stop-color="#101B18"/>
+    </linearGradient>
+    <linearGradient id="line" x1="120" y1="35" x2="1060" y2="275" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#34D399" stop-opacity=".05"/><stop offset=".5" stop-color="#34D399"/><stop offset="1" stop-color="#A3E635" stop-opacity=".18"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(300 0 0 180 930 115)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10B981" stop-opacity=".22"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#86EFAC" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#glow)"/>
+  <g stroke="url(#line)" stroke-width="1.5">
+    <path d="M-30 220 170 220 260 130 420 130 505 215 650 215 760 105 930 105 1030 205 1240 205"/>
+    <path d="M-20 255 130 255 235 150 390 150 480 240 625 240 735 130 900 130 1000 230 1220 230" stroke-opacity=".55"/>
+    <path d="M80 35 180 135 315 135 405 45 545 45 645 145 790 145 895 40 1040 40 1140 140" stroke-opacity=".45"/>
+    <path d="M170 0V300M420 0V300M670 0V300M920 0V300M1170 0V300" stroke-dasharray="3 8" stroke-opacity=".18"/>
+  </g>
+  <g fill="#A7F3D0">
+    <circle cx="170" cy="220" r="4"/><circle cx="420" cy="130" r="4"/><circle cx="650" cy="215" r="4"/><circle cx="930" cy="105" r="4"/><circle cx="1030" cy="205" r="4"/>
+    <circle cx="315" cy="135" r="3" opacity=".65"/><circle cx="790" cy="145" r="3" opacity=".65"/><circle cx="1040" cy="40" r="3" opacity=".65"/>
+  </g>
+  <g fill="#34D399" fill-opacity=".12">
+    <circle cx="930" cy="105" r="28"/><circle cx="650" cy="215" r="20"/><circle cx="170" cy="220" r="16"/>
+  </g>
+  <g fill="#A7F3D0" fill-opacity=".58" font-family="monospace" font-size="11">
+    <text x="58" y="58">01 / SYSTEMS</text><text x="58" y="76">02 / APPLICATIONS</text><text x="58" y="94">03 / DATA FLOWS</text>
+    <text x="970" y="62">BUILD · SHIP · ITERATE</text>
+  </g>
+  <rect x="32" y="22" width="7" height="7" rx="3.5" fill="#34D399"/>
+  <rect x="46" y="22" width="7" height="7" rx="3.5" fill="#A3E635" fill-opacity=".7"/>
+  <rect x="60" y="22" width="7" height="7" rx="3.5" fill="#D1FAE5" fill-opacity=".35"/>
+</svg>
